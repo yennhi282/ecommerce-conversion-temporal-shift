@@ -1,0 +1,41 @@
+{
+  "study": "E-commerce conversion under month-held-out validation",
+  "data_source": "Sakar & Kastro (2018), UCI dataset 468, CC BY 4.0",
+  "data_sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "n": 12330,
+  "positives": 1908,
+  "prevalence": 0.15474452554744525,
+  "duplicate_complete_feature_label_rows": 125,
+  "missing": 0,
+  "train_n": 6175,
+  "validation_n": 881,
+  "test_n": 5274,
+  "train_positive": 655,
+  "validation_positive": 162,
+  "test_positive": 1091,
+  "train_months": [
+    "Feb",
+    "Mar",
+    "May",
+    "June",
+    "Jul"
+  ],
+  "validation_months": [
+    "Aug",
+    "Sep"
+  ],
+  "test_months": [
+    "Oct",
+    "Nov",
+    "Dec"
+  ],
+  "selected_model": "Random forest",
+  "selection_rule": "maximum validation average precision within behavior_context; ties lower Brier",
+  "seed": 20261218,
+  "versions": {
+    "python": "3.12.16",
+    "pandas": "2.2.3",
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0"
+  }
+}

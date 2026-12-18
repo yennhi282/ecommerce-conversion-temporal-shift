@@ -1,0 +1,4 @@
+metric,point,lower,upper,replications,contrast,model
+average_precision,0.3638339963630765,0.3354994500430411,0.38754483821914,600,full_analytics minus behavior_context,Random forest
+roc_auc,0.17596221710984594,0.16067732555270395,0.19082498927823918,600,full_analytics minus behavior_context,Random forest
+brier,-0.042778042778797334,-0.046659107135640865,-0.03888124280770851,600,full_analytics minus behavior_context,Random forest
